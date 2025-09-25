@@ -274,37 +274,6 @@ func TestPanicOnNonCancelledError(t *testing.T) {
 	})
 }
 
-// Benchmark tests
-func BenchmarkReturn(b *testing.B) {
-	for i := 0; i < b.N; i++ {
-		_ = Return("test", nil)
-	}
-}
-
-func BenchmarkReturn2(b *testing.B) {
-	for i := 0; i < b.N; i++ {
-		_, _ = Return2("test", 42, nil)
-	}
-}
-
-func BenchmarkReturnNothing(b *testing.B) {
-	for i := 0; i < b.N; i++ {
-		ReturnNothing(nil)
-	}
-}
-
-func BenchmarkPanicOnNonCancelledError(b *testing.B) {
-	for i := 0; i < b.N; i++ {
-		panicOnNonCancelledError(nil)
-	}
-}
-
-func BenchmarkPanicOnNonCancelledErrorWithContextCanceled(b *testing.B) {
-	for i := 0; i < b.N; i++ {
-		panicOnNonCancelledError(context.Canceled)
-	}
-}
-
 // Additional edge case tests
 func TestEdgeCases(t *testing.T) {
 	t.Run("Return with nil value", func(t *testing.T) {

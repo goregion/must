@@ -1,5 +1,10 @@
 # must
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/goregion/must.svg)](https://pkg.go.dev/github.com/goregion/must)
+[![CI](https://github.com/goregion/must/workflows/CI/badge.svg)](https://github.com/goregion/must/actions)
+[![codecov](https://codecov.io/gh/goregion/must/branch/main/graph/badge.svg)](https://codecov.io/gh/goregion/must)
+[![Go Report Card](https://goreportcard.com/badge/github.com/goregion/must)](https://goreportcard.com/report/github.com/goregion/must)
+
 Helpers for unwrapping Go results by panicking on errors. Designed for places where explicit error handling adds noise, like tests, small tools, or initialization code.
 
 Module: `github.com/goregion/must`
